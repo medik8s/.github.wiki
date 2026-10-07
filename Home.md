@@ -2,7 +2,7 @@
 
 Daily e2e jobs. Each run installs the operator bundle from the operator's `main` branch. Schedule: 04:00 UTC.
 
-## OCP 5.0
+## OCP 5.0 - Branch: main
 
 | Operator | Test Status |
 | --- | --- |
