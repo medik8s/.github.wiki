@@ -207,6 +207,103 @@ PASS
 Ginkgo ran 1 suite in 28.479715737s
 Test Suite Passed
 ```
+### test 4
+
+```
+go run github.com/onsi/ginkgo/v2/ginkgo -v --no-color \
+  --focus="Verify SBRC detectOnlyMode field" \
+  ./tests/sbr-operator/ 2>&1 | tee /tmp/test4
+2026/10/26 15:03:21 Creating new GeneralConfig struct
+2026/10/26 15:03:21 Creating new Medik8sConfig struct
+2026/10/26 15:03:21 Creating new GeneralConfig struct
+2026/10/26 15:03:21 Creating new GeneralConfig struct
+Running Suite: SBR - /home/whayutin/OPENSHIFT/git/MEDIK8S/rhwa-system-tests/tests/sbr-operator
+[medik8s, sbr] 
+==============================================================================================
+Random Seed: 1793048600
+
+Will run 1 of 30 specs
+------------------------------
+[BeforeSuite] 
+/home/whayutin/OPENSHIFT/git/MEDIK8S/rhwa-system-tests/tests/sbr-operator/sbr_suite_test.go:30
+  STEP: Checking if Self Node Remediation (SNR) operator is installed @ 10/26/26 15:03:21.856
+  ✓ SNR operator is installed (CRD "selfnoderemediationconfigs.self-node-remediation.medik8s.io" found)
+  STEP: Checking SNR SelfNodeRemediationConfig for isSoftwareRebootEnabled setting @ 10/26/26 15:03:22.047
+  ⚠ WARNING: SelfNodeRemediationConfig openshift-workload-availability/self-node-remediation-config has isSoftwareRebootEnabled: true
+    This may interfere with SBR watchdog-based fencing tests
+    RECOMMENDATION: Set spec.isSoftwareRebootEnabled: false
+[BeforeSuite] PASSED [0.279 seconds]
+------------------------------
+S
+------------------------------
+SBR Functional — detectOnlyMode Verify SBRC detectOnlyMode field: spec reflection, storage-fault suppression, toggle, and DaemonSet GC [operator:sbr, 88876, test_id:88876, tier:acceptance, frequency:nightly, disruption:nondestructive, platform:any, component:controller]
+/home/whayutin/OPENSHIFT/git/MEDIK8S/rhwa-system-tests/tests/sbr-operator/tests/detect_only.go:514
+  STEP: Verifying SBR operator deployment is ready @ 10/26/26 15:03:22.135
+  STEP: Discovering RWX storage class @ 10/26/26 15:03:22.275
+  Auto-discovered CephFS StorageClass: ocs-external-storagecluster-cephfs (provisioner: openshift-storage.cephfs.csi.ceph.com)
+  Using storage class: ocs-external-storagecluster-cephfs
+  STEP: Listing schedulable worker nodes @ 10/26/26 15:03:22.316
+  Skipping node worker-0 (SBR controller pod runs there)
+  Skipping node worker-1 (SBR controller pod runs there)
+  STEP: Cleaning up any stale detectOnly StorageBasedRemediationConfig from a previous run @ 10/26/26 15:03:22.516
+  STEP: Waiting for stale StorageBasedRemediationConfig to be fully removed before recreating @ 10/26/26 15:03:22.613
+  Skipping watchdog-keepalive pods — SBR_TEST_RHWA1068 not set (RHWA-1068 regression test will be skipped)
+  STEP: Creating StorageBasedRemediationConfig with detectOnlyMode: Enabled @ 10/26/26 15:03:22.652
+  STEP: Waiting for agent DaemonSet pods to be Running with detectOnlyMode: Enabled @ 10/26/26 15:03:22.706
+  STEP: Fetching the StorageBasedRemediationConfig from the cluster @ 10/26/26 15:03:48.369
+  STEP: Patching StorageBasedRemediationConfig to detectOnlyMode: Disabled @ 10/26/26 15:03:48.422
+  STEP: Verifying detectOnlyMode is now Disabled in the StorageBasedRemediationConfig spec @ 10/26/26 15:03:48.473
+  STEP: Verifying agent DaemonSet rolls out running pods with detectOnlyMode: Disabled @ 10/26/26 15:03:48.529
+
+```
+- config
+```
+ oc get storagebasedremediationconfigs.storage-based-remediation.medik8s.io test-sbrc-detect-only -o yaml
+apiVersion: storage-based-remediation.medik8s.io/v1alpha1
+kind: StorageBasedRemediationConfig
+metadata:
+  creationTimestamp: "2026-10-26T21:03:22Z"
+  finalizers:
+  - sbr-operator.medik8s.io/cleanup
+  generation: 2
+  name: test-sbrc-detect-only
+  namespace: openshift-workload-availability
+  resourceVersion: "350923"
+  uid: d26ea930-7d93-418d-9d2c-cf53afdbec0c
+spec:
+  detectOnlyMode: Disabled
+  sbrTimeoutSeconds: 10
+  sharedStorageClass: ocs-external-storagecluster-cephfs
+  watchdogPath: /dev/watchdog
+status:
+  conditions:
+  - lastTransitionTime: "2026-10-26T21:03:33Z"
+    message: 0 of 3 SBR agent pods are ready
+    observedGeneration: 2
+    reason: PodsNotReady
+    status: "False"
+    type: DaemonSetReady
+  - lastTransitionTime: "2026-10-26T21:03:33Z"
+    message: Shared storage PVC 'test-sbrc-detect-only-shared-storage' is configured
+    observedGeneration: 2
+    reason: SharedStorageConfigured
+    status: "True"
+    type: SharedStorageReady
+  - lastTransitionTime: "2026-10-26T21:03:33Z"
+    message: 'StorageBasedRemediationConfig is not ready: DaemonSet not ready, Storage
+      write check not yet confirmed'
+    observedGeneration: 2
+    reason: NotReady
+    status: "False"
+    type: Ready
+  storageValidation:
+    lastProbeTime: "2026-10-26T21:03:52Z"
+    message: Waiting for at least 2 of 3 SBR agents to become ready before confirming
+      concurrent write
+
+```
+
+
 
 
 
