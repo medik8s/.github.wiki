@@ -350,7 +350,140 @@ NAME                                              STATUS     COMPLETIONS   DURAT
 job.batch/test-sbrc-detect-only-sbr-device-init   Complete   1/1           10s        8m
 whayutin@whayutin-thinkpadp1gen7:~/OPENSHIFT/git/MEDIK8S/wao_poc$ 
 ```
-
+```
+ oc describe pod/sbr-agent-test-sbrc-detect-only-94ws8
+Name:                 sbr-agent-test-sbrc-detect-only-94ws8
+Namespace:            openshift-workload-availability
+Priority:             2000001000
+Priority Class Name:  system-node-critical
+Node:                 worker-5/192.168.126.26
+Start Time:           Mon, 26 Oct 2026 15:03:48 -0600
+Labels:               app=sbr-agent
+                      component=sbr-agent
+                      controller-revision-hash=cdc6746ff
+                      managed-by=sbr-operator
+                      pod-template-generation=2
+                      sbrconfig=test-sbrc-detect-only
+                      version=latest
+Annotations:          k8s.ovn.org/pod-networks:
+                        {"default":{"ip_addresses":["10.128.2.24/23"],"mac_address":"0a:58:0a:80:02:18","gateway_ips":["10.128.2.1"],"routes":[{"dest":"10.128.0.0...
+                      k8s.v1.cni.cncf.io/network-status:
+                        [{
+                            "name": "ovn-kubernetes",
+                            "interface": "eth0",
+                            "ips": [
+                                "10.128.2.24"
+                            ],
+                            "mac": "0a:58:0a:80:02:18",
+                            "default": true,
+                            "dns": {}
+                        }]
+                      openshift.io/scc: privileged
+                      prometheus.io/scrape: false
+                      security.openshift.io/validated-scc-subject-type: serviceaccount
+Status:               Running
+IP:                   10.128.2.24
+IPs:
+  IP:           10.128.2.24
+Controlled By:  DaemonSet/sbr-agent-test-sbrc-detect-only
+Containers:
+  sbr-agent:
+    Container ID:  cri-o://c3dd9682fcd8d53ddba5b9d94c568c745a08530924425f5cf5e9768a573e5dd7
+    Image:         quay.io/medik8s/storage-based-remediation-agent:wao
+    Image ID:      quay.io/medik8s/storage-based-remediation-agent@sha256:3faaab8327996fd0fb4650dbe12c0ee7428d3e42423b094580ed4186436d545a
+    Ports:         8080/TCP, 8082/TCP
+    Host Ports:    0/TCP, 0/TCP
+    Args:
+      --watchdog-path=/dev/watchdog
+      --log-level=debug
+      --cluster-name=test-sbrc-detect-only
+      --sbr-config-name=test-sbrc-detect-only
+      --stale-node-timeout=1h0m0s
+      --io-timeout=2s
+      --reboot-method=systemctl-reboot
+      --sbr-timeout-seconds=10
+      --max-consecutive-failures=7
+      --sbr-update-interval=1.666666666s
+      --peer-check-interval=1.666666666s
+      --sbr-device=/dev/sbr/sbr-device
+      --sbr-file-locking=true
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Mon, 26 Oct 2026 15:09:14 -0600
+      Finished:     Mon, 26 Oct 2026 15:09:14 -0600
+    Ready:          False
+    Restart Count:  6
+    Limits:
+      cpu:     100m
+      memory:  256Mi
+    Requests:
+      cpu:      50m
+      memory:   128Mi
+    Liveness:   exec [/bin/sh -c grep -l sbr-agent /proc/*/cmdline 2>/dev/null] delay=30s timeout=10s period=30s #success=1 #failure=3
+    Readiness:  exec [/bin/sh -c test -f /var/run/sbr-agent/preflight-ok && test -c /dev/watchdog && grep -l sbr-agent /proc/*/cmdline 2>/dev/null] delay=60s timeout=5s period=10s #success=1 #failure=6
+    Startup:    exec [/bin/sh -c grep -l sbr-agent /proc/*/cmdline 2>/dev/null] delay=5s timeout=5s period=5s #success=1 #failure=6
+    Environment:
+      NODE_NAME:       (v1:spec.nodeName)
+      POD_NAME:       sbr-agent-test-sbrc-detect-only-94ws8 (v1:metadata.name)
+      POD_NAMESPACE:  openshift-workload-availability (v1:metadata.namespace)
+      POD_IP:          (v1:status.podIP)
+    Mounts:
+      /dev from dev (rw)
+      /dev/sbr from shared-storage (rw)
+      /proc from proc (ro)
+      /sys from sys (ro)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-6szh5 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  sys:
+    Type:          HostPath (bare host directory volume)
+    Path:          /sys
+    HostPathType:  Directory
+  proc:
+    Type:          HostPath (bare host directory volume)
+    Path:          /proc
+    HostPathType:  Directory
+  dev:
+    Type:          HostPath (bare host directory volume)
+    Path:          /dev
+    HostPathType:  Directory
+  shared-storage:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  test-sbrc-detect-only-shared-storage
+    ReadOnly:   false
+  kube-api-access-6szh5:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+    ConfigMapName:           openshift-service-ca.crt
+    ConfigMapOptional:       <nil>
+QoS Class:                   Burstable
+Node-Selectors:              kubernetes.io/os=linux
+                             node-role.kubernetes.io/worker=
+Tolerations:                 :NoSchedule op=Exists
+                             :NoExecute op=Exists
+                             CriticalAddonsOnly op=Exists
+Events:
+  Type     Reason          Age                    From               Message
+  ----     ------          ----                   ----               -------
+  Normal   Scheduled       8m25s                  default-scheduler  Successfully assigned openshift-workload-availability/sbr-agent-test-sbrc-detect-only-94ws8 to worker-5
+  Normal   AddedInterface  8m24s                  multus             Add eth0 [10.128.2.24/23] from ovn-kubernetes
+  Normal   Pulled          3m (x7 over 8m24s)     kubelet            Container image "quay.io/medik8s/storage-based-remediation-agent:wao" already present on machine and can be accessed by the pod
+  Normal   Created         2m59s (x7 over 8m24s)  kubelet            Container created
+  Normal   Started         2m59s (x7 over 8m24s)  kubelet            Container started
+  Warning  BackOff         13s (x25 over 8m22s)   kubelet            Back-off restarting failed container sbr-agent in pod sbr-agent-test-sbrc-detect-only-94ws8_openshift-workload-availability(262bcb21-1c61-496e-9e99-8f44ef1a0204)
+```
 
 
 
