@@ -1,5 +1,14 @@
 # wao testing
 
+## test setup
+```
+export KUBECONFIG=/absolute/path/to/kubeconfig
+export ECO_TEST_FEATURES=snr-operator
+export ECO_TEST_LABELS='operator:snr && tier:acceptance'
+export ECO_REPORTS_DUMP_DIR="$(mktemp -d)"
+export WORKLOAD_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest
+```
+
 - [Environment](#environment)
 - [SNR](#snr)
   - [Test 1:](#test-1)
