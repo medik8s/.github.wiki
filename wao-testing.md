@@ -13,6 +13,38 @@ workload-availability-operator.v0.1.0   Workload Availability Operator   0.1.0  
 ```
 
 ## SNR
+- env
+```
+oc get all
+W1026 14:22:46.802107  349520 warnings.go:70] apps.openshift.io/v1 DeploymentConfig is deprecated in v4.14+, unavailable no sooner than v6.0+
+NAME                                                                  READY   STATUS    RESTARTS        AGE
+pod/engineering-whayutin-workload-availability-operator-bundle-dev    1/1     Running   0               55m
+pod/self-node-remediation-controller-manager-5d64b6bb55-h6bjx         1/1     Running   0               47m
+pod/self-node-remediation-controller-manager-5d64b6bb55-vx472         1/1     Running   0               47m
+pod/self-node-remediation-ds-8jrhn                                    1/1     Running   0               5m42s
+pod/self-node-remediation-ds-9wddw                                    1/1     Running   0               5m55s
+pod/self-node-remediation-ds-b5tq6                                    1/1     Running   0               5m28s
+pod/self-node-remediation-ds-hvl4h                                    1/1     Running   0               5m49s
+pod/self-node-remediation-ds-r7kdr                                    1/1     Running   0               6m2s
+pod/self-node-remediation-ds-wcnqn                                    1/1     Running   0               5m35s
+pod/workload-availability-operator-controller-manager-5495bfd9kklck   1/1     Running   3 (3m41s ago)   52m
+
+NAME                                                               TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/self-node-remediation-controller-manager-metrics-service   ClusterIP   172.30.110.197   <none>        8443/TCP   47m
+service/self-node-remediation-webhook-service                      ClusterIP   172.30.26.125    <none>        443/TCP    47m
+
+NAME                                      DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR   AGE
+daemonset.apps/self-node-remediation-ds   5         5         5       5            5           <none>          46m
+
+NAME                                                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/self-node-remediation-controller-manager            2/2     2            2           47m
+deployment.apps/workload-availability-operator-controller-manager   1/1     1            1           52m
+
+NAME                                                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/self-node-remediation-controller-manager-5d64b6bb55            2         2         2       47m
+replicaset.apps/workload-availability-operator-controller-manager-5495bfd98b   1         1         1       52m
+```
+
 ### test 1
 ```
 go run github.com/onsi/ginkgo/v2/ginkgo -v --no-color   --focus="Verify SNR conditions with non-existent node name" ./tests/snr-operator/ 2>&1 | tee /tmp/test1
