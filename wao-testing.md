@@ -306,6 +306,50 @@ status:
       concurrent write
 
 ```
+```
+whayutin@whayutin-thinkpadp1gen7:~/OPENSHIFT/git/MEDIK8S/wao_poc$ oc get all
+W1026 15:11:23.391900  509861 warnings.go:70] apps.openshift.io/v1 DeploymentConfig is deprecated in v4.14+, unavailable no sooner than v6.0+
+NAME                                                                  READY   STATUS             RESTARTS       AGE
+pod/engineering-whayutin-workload-availability-operator-bundle-dev    1/1     Running            0              103m
+pod/sbr-agent-test-sbrc-detect-only-94ws8                             0/1     CrashLoopBackOff   6 (2m8s ago)   7m34s
+pod/sbr-agent-test-sbrc-detect-only-9ws79                             0/1     CrashLoopBackOff   6 (115s ago)   7m34s
+pod/sbr-agent-test-sbrc-detect-only-nf28n                             0/1     CrashLoopBackOff   6 (119s ago)   7m34s
+pod/sbr-operator-controller-manager-6866c7f6c6-g7f8h                  1/1     Running            0              17m
+pod/sbr-operator-controller-manager-6866c7f6c6-gwzbw                  1/1     Running            0              17m
+pod/self-node-remediation-controller-manager-5d64b6bb55-h6bjx         1/1     Running            0              95m
+pod/self-node-remediation-controller-manager-5d64b6bb55-vx472         1/1     Running            0              95m
+pod/self-node-remediation-ds-8jrhn                                    1/1     Running            0              54m
+pod/self-node-remediation-ds-9wddw                                    1/1     Running            0              54m
+pod/self-node-remediation-ds-b5tq6                                    1/1     Running            0              54m
+pod/self-node-remediation-ds-hvl4h                                    1/1     Running            0              54m
+pod/self-node-remediation-ds-r7kdr                                    1/1     Running            1              54m
+pod/self-node-remediation-ds-wcnqn                                    1/1     Running            0              54m
+pod/test-sbrc-detect-only-sbr-device-init-gr2gc                       0/1     Completed          0              7m59s
+pod/workload-availability-operator-controller-manager-5495bfd9kklck   1/1     Running            3 (52m ago)    100m
+
+NAME                                                               TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/sbr-operator-controller-manager-metrics-service            ClusterIP   172.30.53.101    <none>        8443/TCP   17m
+service/self-node-remediation-controller-manager-metrics-service   ClusterIP   172.30.110.197   <none>        8443/TCP   95m
+service/self-node-remediation-webhook-service                      ClusterIP   172.30.26.125    <none>        443/TCP    95m
+
+NAME                                             DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR                                            AGE
+daemonset.apps/sbr-agent-test-sbrc-detect-only   3         3         0       3            0           kubernetes.io/os=linux,node-role.kubernetes.io/worker=   7m49s
+daemonset.apps/self-node-remediation-ds          6         6         6       6            6           <none>                                                   95m
+
+NAME                                                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/sbr-operator-controller-manager                     2/2     2            2           17m
+deployment.apps/self-node-remediation-controller-manager            2/2     2            2           95m
+deployment.apps/workload-availability-operator-controller-manager   1/1     1            1           100m
+
+NAME                                                                           DESIRED   CURRENT   READY   AGE
+replicaset.apps/sbr-operator-controller-manager-6866c7f6c6                     2         2         2       17m
+replicaset.apps/self-node-remediation-controller-manager-5d64b6bb55            2         2         2       95m
+replicaset.apps/workload-availability-operator-controller-manager-5495bfd98b   1         1         1       100m
+
+NAME                                              STATUS     COMPLETIONS   DURATION   AGE
+job.batch/test-sbrc-detect-only-sbr-device-init   Complete   1/1           10s        8m
+whayutin@whayutin-thinkpadp1gen7:~/OPENSHIFT/git/MEDIK8S/wao_poc$ 
+```
 
 
 
