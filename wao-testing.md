@@ -1,5 +1,12 @@
 # wao testing
 
+- [Environment](#environment)
+- [SNR](#snr)
+  - [Deployment state](#deployment-state)
+  - [Results](#results)
+  - [Test 1: non-existent node name 70584](#test-1-non-existent-node-name-70584)
+  - [Test 2: softdog auto-detect 50770](#test-2-softdog-auto-detect-50770)
+
 versions
 ```
 oc version
