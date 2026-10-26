@@ -11,11 +11,11 @@ export WORKLOAD_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest
 
 - [Environment](#environment)
 - [SNR](#snr)
-  - [Test 1:](#test-1)
-  - [Test 2:](#test-2)
+  - [Test 1:](#test-1) - passed
+  - [Test 2:](#test-2) - passed
 - [SBR](#sbr)
-  - [Test 3:](#test-3)
-  - [Test 4:](#test-4)
+  - [Test 3:](#test-3) - passed
+  - [Test 4:](#test-4) - failed
 
 
 versions
