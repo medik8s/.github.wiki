@@ -16,6 +16,7 @@ export WORKLOAD_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest
 - [SBR](#sbr)
   - [Test 3:](#test-3) - passed
   - [Test 4:](#test-4) - failed
+    - fails the same way as rhwa-5.8 in periodic https://gcsweb-test-platform-results-ci.apps.ci.l2s4.p1.openshiftapps.com/gcs/test-platform-results/logs/periodic-ci-medik8s-storage-based-remediation-medik8s-5.8-5.0-e2e-system-tests-sbr-daily-aws-odf/2114567810272202752/artifacts/e2e-system-tests-sbr-daily-aws-odf/e2e-test/build-log.txt
 
 
 versions
