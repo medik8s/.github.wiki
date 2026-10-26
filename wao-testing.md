@@ -13,6 +13,10 @@ export WORKLOAD_IMAGE=registry.access.redhat.com/ubi9/ubi-minimal:latest
 - [SNR](#snr)
   - [Test 1:](#test-1)
   - [Test 2:](#test-2)
+- [SBR](#sbr)
+  - [Test 3:](#test-3)
+  - [Test 4:](#test-4)
+
 
 versions
 ```
