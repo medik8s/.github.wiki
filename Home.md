@@ -21,6 +21,7 @@ Daily e2e jobs. Each run installs the operator bundle from the operator's `main`
 | NHC — Node HealthCheck Operand | [![wao-nhc-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws) |
 | SNR — Self Node Remediation Operand | [![wao-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws) |
 | FAR — Fence Agent Remediation Operand | [![wao-far-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-far-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-far-daily-aws) |
+| MDR — Machine Deletion Operand | [![wao-mdr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-mdr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-mdr-daily-aws) |
 
 
 
