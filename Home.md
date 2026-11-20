@@ -18,7 +18,9 @@ Daily e2e jobs. Each run installs the operator bundle from the operator's `main`
 | --- | --- |
 | NMO — Node Maintenance Operand | [![wao-nmo-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nmo-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nmo-daily-aws) |
 | SBR — Storage Based Remediation Operand | [![wao-sbr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-sbr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-sbr-daily-aws) |
+| NHC — Node HealthCheck Operand | [![wao-nhc-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws) |
 | SNR — Self Node Remediation Operand | [![wao-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws) |
+
 
 
 ## Previous Versions
