@@ -303,6 +303,7 @@ Presubmits defined under each operator repository.
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-main-5.0-e2e-system-tests-sbr-pr-aws-odf` | presubmit | `` | true | false |
+| SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-main-5.0-e2e-system-tests-sbr-pr-aws-odf-block-per-node` | presubmit | `` | true | false |
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-main-5.0-e2e-system-tests-sbr-upstream-pr-upgrade` | presubmit | `` | true | false |
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-main-5.0-images` | presubmit | `` | true | true |
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
@@ -452,6 +453,23 @@ Presubmits defined under each operator repository.
 | NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nmo-daily-aws` | periodic | `0 4 * * *` |  |  |
 | SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-daily-aws-odf` | periodic | `0 4 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-daily-aws` | periodic | `0 4 * * *` |  |  |
+
+### Version 4.23
+
+#### konflux
+
+`4.23-konflux`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-far-daily-aws` | periodic | `0 3 * * *` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-mdr-daily-aws` | periodic | `0 4 * * *` |  |  |
+| NHC — Node Health Check | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-nhc-daily-aws` | periodic | `0 2 * * *` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-nmo-daily-aws` | periodic | `0 5 * * *` |  |  |
+| SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-sbr-daily-aws-odf` | periodic | `0 0 * * *` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-snr-daily-aws` | periodic | `0 1 * * *` |  |  |
 
 ### Version 4.22
 
