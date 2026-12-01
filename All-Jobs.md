@@ -90,7 +90,7 @@ Presubmits for shared repos (`openshift/rhwa-system-tests`, `medik8s/common`, `m
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
-| FAR — Fence Agents Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-nhc-interop-aws` | presubmit | `` | true | false |
+| RHWA System Tests | `pull-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-aws` | presubmit | `` | true | false |
 
 #### upgrade
 
@@ -427,7 +427,7 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
-| FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-nhc-interop-weekly-aws` | periodic | `0 0 * * 6` |  |  |
+| RHWA System Tests | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-weekly-aws` | periodic | `0 0 * * 6` |  |  |
 
 #### upgrade
 

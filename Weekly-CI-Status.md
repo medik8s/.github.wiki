@@ -61,7 +61,7 @@ Weekly periodics from `openshift/release`, grouped by **version → variant**. D
 
 | Operator | Cron | Status |
 | --- | --- | --- |
-| FAR — Fence Agents Remediation | `0 0 * * 6` | [![e2e-far-nhc-interop-weekly-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-nhc-interop-weekly-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-nhc-interop-weekly-aws) |
+| RHWA System Tests | `0 0 * * 6` | [![e2e-interop-weekly-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-weekly-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-weekly-aws) |
 
 ### upgrade
 
