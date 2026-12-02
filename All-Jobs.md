@@ -308,6 +308,19 @@ Presubmits defined under each operator repository.
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-main-5.0-images` | presubmit | `` | true | true |
 | SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.22
+
+##### default
+
+`4.22`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-release-0.3-4.22-e2e-system-tests-sbr-pr-aws-odf` | presubmit | `` | true | false |
+| SBR — Storage Based Remediation | `pull-ci-medik8s-storage-based-remediation-release-0.3-4.22-images` | presubmit | `` | false | true |
+
 ### SNR — Self Node Remediation
 
 `medik8s/self-node-remediation`
