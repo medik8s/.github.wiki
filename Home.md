@@ -1,4 +1,7 @@
 <!-- AUTO-GENERATED:DAILY-START -->
+# Open CVE PR's
+https://github.com/medik8s/.github/wiki/Open-CVE-Patches
+
 # Current CI Status
 
 Only explicit `*-daily-*` periodics from `openshift/release`, grouped by **version → variant**. Default table is Operators; WAO and Interop are always separate. Updated automatically.
