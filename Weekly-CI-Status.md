@@ -1,7 +1,7 @@
 <!-- AUTO-GENERATED: Do not edit; overwritten by the wiki-ci-status workflow. -->
 # Weekly CI Status
 
-Weekly periodics from `openshift/release`, grouped by **version → variant**. Default table is Operators; WAO and Interop are always separate. Updated automatically.
+Weekly periodics from `openshift/release` (excluding `*-candidate-*`), grouped by **version → variant**. Default table is Operators; WAO and Interop are always separate. Updated automatically.
 
 ## Version 5.0
 
