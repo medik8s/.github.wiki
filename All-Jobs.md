@@ -460,11 +460,17 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-far-candidate-daily-aws` | periodic | `0 6 * * *` |  |  |
 | FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-far-daily-aws` | periodic | `0 4 * * *` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-mdr-candidate-daily-aws` | periodic | `0 6 * * *` |  |  |
 | MDR — Machine Deletion Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-mdr-daily-aws` | periodic | `0 4 * * *` |  |  |
+| NHC — Node Health Check | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nhc-candidate-daily-aws` | periodic | `0 6 * * *` |  |  |
 | NHC — Node Health Check | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nhc-daily-aws` | periodic | `0 4 * * *` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nmo-candidate-daily-aws` | periodic | `0 6 * * *` |  |  |
 | NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nmo-daily-aws` | periodic | `0 4 * * *` |  |  |
+| SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-candidate-daily-aws-odf` | periodic | `0 6 * * *` |  |  |
 | SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-daily-aws-odf` | periodic | `0 4 * * *` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-candidate-daily-aws` | periodic | `0 6 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-daily-aws` | periodic | `0 4 * * *` |  |  |
 
 ### Version 4.23
