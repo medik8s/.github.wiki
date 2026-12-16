@@ -41,12 +41,12 @@ Only explicit `*-daily-*` periodics from `openshift/release` (excluding `*-candi
 
 | Operator | Status |
 | --- | --- |
-| FAR — Fence Agent Remediation Operand | [![install-wao-far-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-far-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-far-daily-aws) |
-| MDR — Machine Deletion Operand | [![install-wao-mdr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-mdr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-mdr-daily-aws) |
-| NHC — Node HealthCheck Operand | [![install-wao-nhc-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws) |
-| NMO — Node Maintenance Operand | [![install-wao-nmo-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nmo-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nmo-daily-aws) |
-| SBR — Storage Based Remediation Operand | [![install-wao-sbr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-sbr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-sbr-daily-aws) |
-| SNR — Self Node Remediation Operand | [![install-wao-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws) |
+| FAR — Fence Agent Remediation Operand | [![install-wao-far-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-far-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-far-daily-aws) |
+| MDR — Machine Deletion Operand | [![install-wao-mdr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-mdr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-mdr-daily-aws) |
+| NHC — Node HealthCheck Operand | [![install-wao-nhc-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nhc-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nhc-daily-aws) |
+| NMO — Node Maintenance Operand | [![install-wao-nmo-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nmo-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nmo-daily-aws) |
+| SBR — Storage Based Remediation Operand | [![install-wao-sbr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-sbr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-sbr-daily-aws) |
+| SNR — Self Node Remediation Operand | [![install-wao-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-snr-daily-aws) |
 
 ### upstream
 
@@ -79,6 +79,22 @@ Only explicit `*-daily-*` periodics from `openshift/release` (excluding `*-candi
 | NMO — Node Maintenance Operator | [![e2e-nmo-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-nmo-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-nmo-daily-aws) |
 | SBR — Storage Based Remediation + ODF | [![e2e-sbr-daily-aws-odf](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-sbr-daily-aws-odf)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-sbr-daily-aws-odf) |
 | SNR — Self Node Remediation | [![e2e-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-rhwa-system-tests-main-4.23-konflux-e2e-snr-daily-aws) |
+
+## Version 4.20
+
+### default
+
+`4.20`
+
+#### Operators
+
+| Operator | Status |
+| --- | --- |
+| FAR — Fence Agents Remediation | [![e2e-far-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-fence-agents-remediation-release-0.6-4.20-e2e-far-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-fence-agents-remediation-release-0.6-4.20-e2e-far-daily-aws) |
+| MDR — Machine Deletion Remediation | [![e2e-mdr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-e2e-mdr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-e2e-mdr-daily-aws) |
+| NHC — Node Health Check | [![e2e-nhc-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-e2e-nhc-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-e2e-nhc-daily-aws) |
+| NMO — Node Maintenance Operator | [![e2e-nmo-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.20-e2e-nmo-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.20-e2e-nmo-daily-aws) |
+| SNR — Self Node Remediation | [![e2e-snr-daily-aws](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-medik8s-self-node-remediation-release-0.11-4.20-e2e-snr-daily-aws)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-medik8s-self-node-remediation-release-0.11-4.20-e2e-snr-daily-aws) |
 <!-- AUTO-GENERATED:DAILY-END -->
 
 ## Previous Versions

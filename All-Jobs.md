@@ -92,6 +92,29 @@ Presubmits for shared repos (`openshift/rhwa-system-tests`, `medik8s/common`, `m
 | --- | --- | --- | --- | --- | --- |
 | RHWA System Tests | `pull-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-aws` | presubmit | `` | true | false |
 
+#### s390x
+
+`5.0-s390x`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NHC — Node Health Check | `pull-ci-openshift-rhwa-system-tests-main-5.0-s390x-e2e-nhc-s390x` | presubmit | `` | true | false |
+| NMO — Node Maintenance Operator | `pull-ci-openshift-rhwa-system-tests-main-5.0-s390x-e2e-nmo-s390x` | presubmit | `` | true | false |
+| SNR — Self Node Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-s390x-e2e-snr-s390x` | presubmit | `` | true | false |
+
+#### s390x-fresh-install
+
+`5.0-s390x-fresh-install`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NHC — Node Health Check | `pull-ci-openshift-rhwa-system-tests-main-5.0-s390x-fresh-install-e2e-nhc-fresh-install-s390x` | presubmit | `` | true | false |
+| RHWA System Tests | `pull-ci-openshift-rhwa-system-tests-main-5.0-s390x-fresh-install-images` | presubmit | `` | false | true |
+
 #### upgrade
 
 `5.0-upgrade`
@@ -526,14 +549,14 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
-| FAR — Fence Agent Remediation Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-far-pr-aws` | presubmit | `` | true | false |
-| MDR — Machine Deletion Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-mdr-pr-aws` | presubmit | `` | true | false |
-| NHC — Node HealthCheck Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-nhc-pr-aws` | presubmit | `` | true | false |
-| NMO — Node Maintenance Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-nmo-pr-aws` | presubmit | `` | true | false |
-| SBR — Storage Based Remediation Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-sbr-pr-aws` | presubmit | `` | true | false |
-| SNR — Self Node Remediation Operand | `pull-ci-medik8s-workload-availability-operator-wao-5.0-e2e-wao-snr-pr-aws` | presubmit | `` | true | false |
-| WAO — Workload Availability Operator | `pull-ci-medik8s-workload-availability-operator-wao-5.0-ci-index` | presubmit | `` | false | true |
-| WAO — Workload Availability Operator | `pull-ci-medik8s-workload-availability-operator-wao-5.0-images` | presubmit | `` | false | true |
+| FAR — Fence Agent Remediation Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-far-pr-aws` | presubmit | `` | true | false |
+| MDR — Machine Deletion Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-mdr-pr-aws` | presubmit | `` | true | false |
+| NHC — Node HealthCheck Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-nhc-pr-aws` | presubmit | `` | true | false |
+| NMO — Node Maintenance Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-nmo-pr-aws` | presubmit | `` | true | false |
+| SBR — Storage Based Remediation Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-sbr-pr-aws` | presubmit | `` | true | false |
+| SNR — Self Node Remediation Operand | `pull-ci-medik8s-workload-availability-operator-main-5.0-e2e-wao-snr-pr-aws` | presubmit | `` | true | false |
+| WAO — Workload Availability Operator | `pull-ci-medik8s-workload-availability-operator-main-5.0-ci-index` | presubmit | `` | false | true |
+| WAO — Workload Availability Operator | `pull-ci-medik8s-workload-availability-operator-main-5.0-images` | presubmit | `` | false | true |
 
 ## Periodics
 
@@ -594,12 +617,12 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
-| FAR — Fence Agent Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-far-daily-aws` | periodic | `0 8 * * *` |  |  |
-| MDR — Machine Deletion Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-mdr-daily-aws` | periodic | `0 9 * * *` |  |  |
-| NHC — Node HealthCheck Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nhc-daily-aws` | periodic | `0 6 * * *` |  |  |
-| NMO — Node Maintenance Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-nmo-daily-aws` | periodic | `0 4 * * *` |  |  |
-| SBR — Storage Based Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-sbr-daily-aws` | periodic | `0 7 * * *` |  |  |
-| SNR — Self Node Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-wao-5.0-install-wao-snr-daily-aws` | periodic | `0 5 * * *` |  |  |
+| FAR — Fence Agent Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-far-daily-aws` | periodic | `0 8 * * *` |  |  |
+| MDR — Machine Deletion Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-mdr-daily-aws` | periodic | `0 9 * * *` |  |  |
+| NHC — Node HealthCheck Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nhc-daily-aws` | periodic | `0 6 * * *` |  |  |
+| NMO — Node Maintenance Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-nmo-daily-aws` | periodic | `0 4 * * *` |  |  |
+| SBR — Storage Based Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-sbr-daily-aws` | periodic | `0 7 * * *` |  |  |
+| SNR — Self Node Remediation Operand | `periodic-ci-medik8s-workload-availability-operator-main-5.0-install-wao-snr-daily-aws` | periodic | `0 5 * * *` |  |  |
 
 #### disconnected
 
@@ -754,6 +777,22 @@ Presubmits defined under each operator repository.
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
 | SBR — Storage Based Remediation | `periodic-ci-openshift-rhwa-system-tests-main-4.21-disconnected-e2e-sbr-weekly-aws-disconnected-nfs` | periodic | `0 12 * * 3` |  |  |
+
+### Version 4.20
+
+#### default
+
+`4.20`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-release-0.6-4.20-e2e-far-daily-aws` | periodic | `0 2 * * *` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-e2e-mdr-daily-aws` | periodic | `0 5 * * *` |  |  |
+| NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-e2e-nhc-daily-aws` | periodic | `0 4 * * *` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.20-e2e-nmo-daily-aws` | periodic | `0 6 * * *` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-release-0.11-4.20-e2e-snr-daily-aws` | periodic | `0 3 * * *` |  |  |
 
 ## Other
 
