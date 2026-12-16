@@ -1,3 +1,14 @@
+## Variant legend
+
+Daily jobs are grouped by CI variant:
+
+- **default** — Operator under test built and installed from source for most operator dailies. Exceptions:
+  - `rhwa-system-tests` bare-variant TLS/PQC jobs install via the Konflux FBC catalog (`medik8s-setup`).
+  - WAO dailies install via optional-operators / CI index (not source-build).
+  - On MDR/NHC/SNR release-branch jobs, peer operators may come from Quay while the SUT is still built from source.
+- **upstream** — Operators installed from Quay upstream bundles/images.
+- **konflux** — Operators installed from the Konflux FBC catalog (downstream/Konflux builds via OLM).
+
 <!-- AUTO-GENERATED:DAILY-START -->
 # Current CI Status
 
