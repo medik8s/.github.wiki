@@ -91,6 +91,7 @@ Presubmits for shared repos (`openshift/rhwa-system-tests`, `medik8s/common`, `m
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
 | RHWA System Tests | `pull-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-aws` | presubmit | `` | true | false |
+| RHWA System Tests | `pull-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-candidate-aws` | presubmit | `` | true | false |
 
 #### s390x
 
@@ -134,14 +135,20 @@ Presubmits for shared repos (`openshift/rhwa-system-tests`, `medik8s/common`, `m
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
 | FAR — Fence Agents Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-far-aws` | presubmit | `` | true | false |
+| FAR — Fence Agents Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-far-candidate-aws` | presubmit | `` | true | false |
 | MDR — Machine Deletion Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-mdr-aws` | presubmit | `` | true | false |
+| MDR — Machine Deletion Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-mdr-candidate-aws` | presubmit | `` | true | false |
 | NHC — Node Health Check | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nhc-aws-destructive` | presubmit | `` | true | false |
 | NHC — Node Health Check | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nhc-aws-nondestructive` | presubmit | `` | true | false |
+| NHC — Node Health Check | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nhc-candidate-aws` | presubmit | `` | true | false |
 | NMO — Node Maintenance Operator | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nmo-aws` | presubmit | `` | true | false |
+| NMO — Node Maintenance Operator | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-nmo-candidate-aws` | presubmit | `` | true | false |
 | SBR — Storage Based Remediation + ODF | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-aws-odf-destructive` | presubmit | `` | true | false |
 | SBR — Storage Based Remediation + ODF | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-aws-odf-nondestructive` | presubmit | `` | true | false |
+| SBR — Storage Based Remediation + ODF | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-sbr-candidate-aws-odf` | presubmit | `` | true | false |
 | SNR — Self Node Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-aws-destructive` | presubmit | `` | true | false |
 | SNR — Self Node Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-aws-nondestructive` | presubmit | `` | true | false |
+| SNR — Self Node Remediation | `pull-ci-openshift-rhwa-system-tests-main-5.0-upstream-e2e-snr-candidate-aws` | presubmit | `` | true | false |
 
 ### Version 4.22
 
@@ -663,6 +670,7 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
+| RHWA System Tests | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-candidate-daily-aws` | periodic | `0 2 * * *` |  |  |
 | RHWA System Tests | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-interop-weekly-aws` | periodic | `0 0 * * 6` |  |  |
 
 #### upgrade
