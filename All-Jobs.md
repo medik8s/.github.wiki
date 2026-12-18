@@ -273,6 +273,21 @@ Presubmits defined under each operator repository.
 | FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-main-5.0-images` | presubmit | `` | true | true |
 | FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.21
+
+##### default
+
+`4.21`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.7-4.21-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.7-4.21-images` | presubmit | `` | false | true |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.7-4.21-openshift-e2e` | presubmit | `` | false | false |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.7-4.21-test` | presubmit | `` | false | false |
+
 #### Version 4.20
 
 ##### default
@@ -287,6 +302,21 @@ Presubmits defined under each operator repository.
 | FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.20-images` | presubmit | `` | false | true |
 | FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.20-openshift-e2e` | presubmit | `` | false | false |
 | FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.20-test` | presubmit | `` | false | false |
+
+#### Version 4.18
+
+##### default
+
+`4.18`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.18-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.18-images` | presubmit | `` | false | true |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.18-openshift-e2e` | presubmit | `` | false | false |
+| FAR — Fence Agents Remediation | `pull-ci-medik8s-fence-agents-remediation-release-0.6-4.18-test` | presubmit | `` | false | false |
 
 ### MDR — Machine Deletion Remediation
 
@@ -320,6 +350,21 @@ Presubmits defined under each operator repository.
 | MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-main-5.0-images` | presubmit | `` | true | true |
 | MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.21
+
+##### default
+
+`4.21`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.6-4.21-ci-bundle-machine-deletion-remediation-bundle` | presubmit | `` | false | true |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.6-4.21-images` | presubmit | `` | false | true |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.6-4.21-openshift-e2e` | presubmit | `` | false | false |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.6-4.21-test` | presubmit | `` | false | false |
+
 #### Version 4.20
 
 ##### default
@@ -334,6 +379,21 @@ Presubmits defined under each operator repository.
 | MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-images` | presubmit | `` | false | true |
 | MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-openshift-e2e` | presubmit | `` | false | false |
 | MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-test` | presubmit | `` | false | false |
+
+#### Version 4.18
+
+##### default
+
+`4.18`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.18-ci-bundle-machine-deletion-remediation-bundle` | presubmit | `` | false | true |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.18-images` | presubmit | `` | false | true |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.18-openshift-e2e` | presubmit | `` | false | false |
+| MDR — Machine Deletion Remediation | `pull-ci-medik8s-machine-deletion-remediation-release-0.5-4.18-test` | presubmit | `` | false | false |
 
 ### NHC — Node Health Check
 
@@ -368,6 +428,21 @@ Presubmits defined under each operator repository.
 | NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-main-5.0-images` | presubmit | `` | true | true |
 | NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.21
+
+##### default
+
+`4.21`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.11-4.21-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.11-4.21-images` | presubmit | `` | false | true |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.11-4.21-openshift-e2e` | presubmit | `` | false | false |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.11-4.21-test` | presubmit | `` | false | false |
+
 #### Version 4.20
 
 ##### default
@@ -382,6 +457,21 @@ Presubmits defined under each operator repository.
 | NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-images` | presubmit | `` | false | true |
 | NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-openshift-e2e` | presubmit | `` | false | false |
 | NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-test` | presubmit | `` | false | false |
+
+#### Version 4.18
+
+##### default
+
+`4.18`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.18-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.18-images` | presubmit | `` | false | true |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.18-openshift-e2e` | presubmit | `` | false | false |
+| NHC — Node Health Check | `pull-ci-medik8s-node-healthcheck-operator-release-0.10-4.18-test` | presubmit | `` | false | false |
 
 ### NMO — Node Maintenance Operator
 
@@ -415,6 +505,21 @@ Presubmits defined under each operator repository.
 | NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-main-5.0-images` | presubmit | `` | true | true |
 | NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.21
+
+##### default
+
+`4.21`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.20-4.21-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.20-4.21-images` | presubmit | `` | false | true |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.20-4.21-openshift-e2e` | presubmit | `` | false | false |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.20-4.21-test` | presubmit | `` | false | false |
+
 #### Version 4.20
 
 ##### default
@@ -429,6 +534,21 @@ Presubmits defined under each operator repository.
 | NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.20-images` | presubmit | `` | false | true |
 | NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.20-openshift-e2e` | presubmit | `` | false | false |
 | NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.20-test` | presubmit | `` | false | false |
+
+#### Version 4.18
+
+##### default
+
+`4.18`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.18-ci-bundle-my-bundle` | presubmit | `` | false | true |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.18-images` | presubmit | `` | false | true |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.18-openshift-e2e` | presubmit | `` | false | false |
+| NMO — Node Maintenance Operator | `pull-ci-medik8s-node-maintenance-operator-release-0.19-4.18-test` | presubmit | `` | false | false |
 
 ### SBR — Storage Based Remediation
 
@@ -508,6 +628,21 @@ Presubmits defined under each operator repository.
 | SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-main-5.0-images` | presubmit | `` | true | true |
 | SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-medik8s-5.8-5.0-images` | presubmit | `` | false | true |
 
+#### Version 4.21
+
+##### default
+
+`4.21`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.12-4.21-ci-bundle-self-node-remediation-bundle` | presubmit | `` | false | true |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.12-4.21-images` | presubmit | `` | false | true |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.12-4.21-openshift-e2e` | presubmit | `` | false | false |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.12-4.21-test` | presubmit | `` | false | false |
+
 #### Version 4.20
 
 ##### default
@@ -522,6 +657,21 @@ Presubmits defined under each operator repository.
 | SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.20-images` | presubmit | `` | false | true |
 | SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.20-openshift-e2e` | presubmit | `` | false | false |
 | SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.20-test` | presubmit | `` | false | false |
+
+#### Version 4.18
+
+##### default
+
+`4.18`
+
+###### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.18-ci-bundle-self-node-remediation-bundle` | presubmit | `` | false | true |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.18-images` | presubmit | `` | false | true |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.18-openshift-e2e` | presubmit | `` | false | false |
+| SNR — Self Node Remediation | `pull-ci-medik8s-self-node-remediation-release-0.11-4.18-test` | presubmit | `` | false | false |
 
 ### WAO — Workload Availability Operator
 
