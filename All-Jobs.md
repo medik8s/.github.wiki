@@ -1041,6 +1041,20 @@ Presubmits defined under each operator repository.
 | NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.20-e2e-nmo-daily-aws` | periodic | `0 6 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-release-0.11-4.20-e2e-snr-daily-aws` | periodic | `0 3 * * *` |  |  |
 
+#### konflux
+
+`4.20-konflux`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-release-0.6-4.20-konflux-e2e-far-daily-aws` | periodic | `0 14 * * *` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-release-0.5-4.20-konflux-e2e-mdr-daily-aws` | periodic | `0 17 * * *` |  |  |
+| NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.20-konflux-e2e-nhc-daily-aws` | periodic | `0 16 * * *` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.20-konflux-e2e-nmo-daily-aws` | periodic | `0 18 * * *` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-release-0.11-4.20-konflux-e2e-snr-daily-aws` | periodic | `0 15 * * *` |  |  |
+
 ### Version 4.18
 
 #### default
@@ -1056,6 +1070,22 @@ Presubmits defined under each operator repository.
 | NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.18-e2e-nhc-daily-aws` | periodic | `0 4 * * *` |  |  |
 | NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.18-e2e-nmo-daily-aws` | periodic | `0 6 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-release-0.11-4.18-e2e-snr-daily-aws` | periodic | `0 3 * * *` |  |  |
+
+### Version 4.16
+
+#### default
+
+`4.16`
+
+##### Operators
+
+| Operator | Name | Type | Cron | Optional | Always run |
+| --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-release-0.6-4.16-e2e-far-daily-aws` | periodic | `0 2 * * *` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-release-0.5-4.16-e2e-mdr-daily-aws` | periodic | `0 5 * * *` |  |  |
+| NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-release-0.10-4.16-e2e-nhc-daily-aws` | periodic | `0 4 * * *` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-release-0.19-4.16-e2e-nmo-daily-aws` | periodic | `0 6 * * *` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-release-0.11-4.16-e2e-snr-daily-aws` | periodic | `0 3 * * *` |  |  |
 
 ## Other
 
