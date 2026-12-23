@@ -1,6 +1,6 @@
 # Open Release Bump PRs
 
-**Last checked:** 2026-12-23 07:06 UTC · **20 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
+**Last checked:** 2026-12-23 07:11 UTC · **20 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
 
 Public GitHub status board for release-version/CSV bumps in medik8s. Target versions come from each PR head’s `Makefile` (`DEFAULT_VERSION`), not its title. CI and review statuses are point-in-time; a passing check is not release approval. Dependency-bump PRs are excluded. Related: [Open CVE Patches](https://github.com/medik8s/.github/wiki/Open-CVE-Patches).
 
@@ -15,7 +15,7 @@ Public GitHub status board for release-version/CSV bumps in medik8s. Target vers
 | NHC · Node Healthcheck Operator | 🟡 [#514](https://github.com/medik8s/node-healthcheck-operator/pull/514) `v0.10.5` | 🟡 [#513](https://github.com/medik8s/node-healthcheck-operator/pull/513) `v0.11.2` | 🟡 [#515](https://github.com/medik8s/node-healthcheck-operator/pull/515) `v0.12.3` | — |
 | NMO · Node Maintenance Operator | 🔴 [#238](https://github.com/medik8s/node-maintenance-operator/pull/238) `v0.19.2` | 🔴 [#236](https://github.com/medik8s/node-maintenance-operator/pull/236) `v0.20.3` | 🔴 [#237](https://github.com/medik8s/node-maintenance-operator/pull/237) `v0.21.3` | — |
 | SNR · Self Node Remediation | 🟡 [#438](https://github.com/medik8s/self-node-remediation/pull/438) `v0.11.3` | 🟡 [#439](https://github.com/medik8s/self-node-remediation/pull/439) `v0.12.3` | 🟡 [#440](https://github.com/medik8s/self-node-remediation/pull/440) `v0.13.3` | 🟡 [#442](https://github.com/medik8s/self-node-remediation/pull/442) `v5.8.2` |
-| SBR · Storage Based Remediation | — | — | 🟡 [#248](https://github.com/medik8s/storage-based-remediation/pull/248) `v0.3.3` | — |
+| SBR · Storage Based Remediation | — | — | 🟢 [#248](https://github.com/medik8s/storage-based-remediation/pull/248) `v0.3.3` | — |
 | Console · Node Remediation Console | 🟡 [#173](https://github.com/medik8s/node-remediation-console/pull/173) `v0.10.5` | 🟡 [#172](https://github.com/medik8s/node-remediation-console/pull/172) `v0.11.2` | 🟡 [#174](https://github.com/medik8s/node-remediation-console/pull/174) `v0.12.3` | — |
 
 ## Campaign PRs by operator
@@ -65,7 +65,7 @@ Public GitHub status board for release-version/CSV bumps in medik8s. Target vers
 
 | Stream / base | Target | PR | State | Approvals | Review | CI | Labels | Updated (UTC) |
 |---|---|---|---|---:|---|---|---|---|
-| OCP 4.22 (`release-0.3`) | `v0.3.3` | [#248](https://github.com/medik8s/storage-based-remediation/pull/248) | 🟡 Open | 2 | ✅ Approved | ✅ Passing | approved, lgtm | 2026-12-23 07:05 |
+| OCP 4.22 (`release-0.3`) | `v0.3.3` | [#248](https://github.com/medik8s/storage-based-remediation/pull/248) | 🟢 Merged | 2 | ✅ Approved | ✅ Passing | approved, lgtm | 2026-12-23 07:06 |
 
 ### Console · Node Remediation Console
 
