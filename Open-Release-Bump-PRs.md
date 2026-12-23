@@ -1,4 +1,4 @@
-# Open Release Bump PRs
+# Open Release Bump PRs — [RHWA-2421](https://redhat.atlassian.net/browse/RHWA-2421) · [CVE-2026-134923](https://access.redhat.com/security/cve/cve-2026-134923)
 
 **Last checked:** 2026-12-23 07:11 UTC · **20 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
 
