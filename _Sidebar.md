@@ -5,5 +5,6 @@
 * [Candidate Tests Jobs](https://github.com/medik8s/.github/wiki/Candidates)
 ---
 * [CVE PR's](https://github.com/medik8s/.github/wiki/Open-CVE-Patches)
+* [Release Bump PRs](https://github.com/medik8s/.github/wiki/Open-Release-Bump-PRs)
 * [RHWA-5.8 CI](https://github.com/medik8s/.github/wiki/RHWA%E2%80%905.8-CI)
 
