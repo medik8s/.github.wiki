@@ -1,6 +1,6 @@
 # Open Release Bump PRs — [RHWA-2421](https://redhat.atlassian.net/browse/RHWA-2421) · [CVE-2026-134923](https://access.redhat.com/security/cve/cve-2026-134923)
 
-**Last checked:** 2026-12-24 04:30 UTC · **25 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
+**Last checked:** 2026-12-24 06:28 UTC · **25 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
 
 Public GitHub status board for release-version/CSV bumps and their follow-up consistency fixes in medik8s. Target versions come from each PR head’s `Makefile` (`DEFAULT_VERSION`), not its title. CI and review statuses are point-in-time; a passing check is not release approval. Dependency-bump PRs are excluded. Related: [Open CVE Patches](https://github.com/medik8s/.github/wiki/Open-CVE-Patches).
 
@@ -11,7 +11,7 @@ Public GitHub status board for release-version/CSV bumps and their follow-up con
 | Operator | OCP 4.20 | OCP 4.21 | OCP 4.22 | medik8s-5.8 |
 |---|---|---|---|---|
 | FAR · Fence Agents Remediation | 🟢 [#277](https://github.com/medik8s/fence-agents-remediation/pull/277) `v0.6.3` | 🟢 [#278](https://github.com/medik8s/fence-agents-remediation/pull/278) `v0.7.2` | 🟢 [#276](https://github.com/medik8s/fence-agents-remediation/pull/276) `v0.8.3` | — |
-| MDR · Machine Deletion Remediation | 🔴 [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) `v0.5.2` | 🔴 [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) `v0.6.2` | 🟢 [#242](https://github.com/medik8s/machine-deletion-remediation/pull/242) `v0.7.3` | — |
+| MDR · Machine Deletion Remediation | 🟢 [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) `v0.5.2` | 🟢 [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) `v0.6.2` | 🟢 [#242](https://github.com/medik8s/machine-deletion-remediation/pull/242) `v0.7.3` | — |
 | NHC · Node Healthcheck Operator | 🟢 [#514](https://github.com/medik8s/node-healthcheck-operator/pull/514) `v0.10.5`<br>🟩 [#518](https://github.com/medik8s/node-healthcheck-operator/pull/518) `v0.10.5` | 🟢 [#513](https://github.com/medik8s/node-healthcheck-operator/pull/513) `v0.11.2`<br>🟩 [#517](https://github.com/medik8s/node-healthcheck-operator/pull/517) `v0.11.2` | 🟢 [#515](https://github.com/medik8s/node-healthcheck-operator/pull/515) `v0.12.3`<br>🟩 [#519](https://github.com/medik8s/node-healthcheck-operator/pull/519) `v0.12.3` | — |
 | NMO · Node Maintenance Operator | 🟢 [#238](https://github.com/medik8s/node-maintenance-operator/pull/238) `v0.19.2` | 🟢 [#236](https://github.com/medik8s/node-maintenance-operator/pull/236) `v0.20.3` | 🟢 [#237](https://github.com/medik8s/node-maintenance-operator/pull/237) `v0.21.3` | — |
 | SNR · Self Node Remediation | 🟢 [#438](https://github.com/medik8s/self-node-remediation/pull/438) `v0.11.3` | 🟢 [#439](https://github.com/medik8s/self-node-remediation/pull/439) `v0.12.3` | 🟢 [#440](https://github.com/medik8s/self-node-remediation/pull/440) `v0.13.3` | 🟢 [#442](https://github.com/medik8s/self-node-remediation/pull/442) `v5.8.2`<br>🟩 [#443](https://github.com/medik8s/self-node-remediation/pull/443) `v5.8.2` |
@@ -32,8 +32,8 @@ Public GitHub status board for release-version/CSV bumps and their follow-up con
 
 | Stream / base | Target | PR | State | Approvals | Review | CI | Labels | Updated (UTC) |
 |---|---|---|---|---:|---|---|---|---|
-| OCP 4.20 (`release-0.5`) | `v0.5.2` | [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) | 🔴 Open (blocked) | 4 | ✅ Approved | ⏳ Pending | approved, do-not-merge/hold, lgtm | 2026-12-24 04:29 |
-| OCP 4.21 (`release-0.6`) | `v0.6.2` | [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) | 🔴 Open (blocked) | 4 | ✅ Approved | ⏳ Pending | do-not-merge/hold, lgtm, ok-to-test | 2026-12-24 04:29 |
+| OCP 4.20 (`release-0.5`) | `v0.5.2` | [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) | 🟢 Merged | 4 | ✅ Approved | ✅ Passing | approved, lgtm | 2026-12-24 06:22 |
+| OCP 4.21 (`release-0.6`) | `v0.6.2` | [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) | 🟢 Merged | 4 | ✅ Approved | ❌ Failing | approved, lgtm, ok-to-test | 2026-12-24 06:24 |
 | OCP 4.22 (`release-0.7`) | `v0.7.3` | [#242](https://github.com/medik8s/machine-deletion-remediation/pull/242) | 🟢 Merged | 3 | ✅ Approved | ✅ Passing | approved, lgtm | 2026-12-23 14:08 |
 
 ### NHC · Node Healthcheck Operator
