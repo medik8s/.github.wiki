@@ -1,6 +1,6 @@
 # Open Release Bump PRs — [RHWA-2421](https://redhat.atlassian.net/browse/RHWA-2421) · [CVE-2026-134923](https://access.redhat.com/security/cve/cve-2026-134923)
 
-**Last checked:** 2026-12-24 04:29 UTC · **25 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
+**Last checked:** 2026-12-24 04:30 UTC · **25 tracked PRs** · **Discovery window:** Dec 22–24, 2026.
 
 Public GitHub status board for release-version/CSV bumps and their follow-up consistency fixes in medik8s. Target versions come from each PR head’s `Makefile` (`DEFAULT_VERSION`), not its title. CI and review statuses are point-in-time; a passing check is not release approval. Dependency-bump PRs are excluded. Related: [Open CVE Patches](https://github.com/medik8s/.github/wiki/Open-CVE-Patches).
 
@@ -32,8 +32,8 @@ Public GitHub status board for release-version/CSV bumps and their follow-up con
 
 | Stream / base | Target | PR | State | Approvals | Review | CI | Labels | Updated (UTC) |
 |---|---|---|---|---:|---|---|---|---|
-| OCP 4.20 (`release-0.5`) | `v0.5.2` | [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) | 🔴 Open (blocked) | 4 | ✅ Approved | ❌ Failing | approved, do-not-merge/hold, lgtm | 2026-12-23 17:18 |
-| OCP 4.21 (`release-0.6`) | `v0.6.2` | [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) | 🔴 Open (blocked) | 4 | ✅ Approved | ❌ Failing | do-not-merge/hold, lgtm, ok-to-test | 2026-12-23 16:49 |
+| OCP 4.20 (`release-0.5`) | `v0.5.2` | [#243](https://github.com/medik8s/machine-deletion-remediation/pull/243) | 🔴 Open (blocked) | 4 | ✅ Approved | ⏳ Pending | approved, do-not-merge/hold, lgtm | 2026-12-24 04:29 |
+| OCP 4.21 (`release-0.6`) | `v0.6.2` | [#241](https://github.com/medik8s/machine-deletion-remediation/pull/241) | 🔴 Open (blocked) | 4 | ✅ Approved | ⏳ Pending | do-not-merge/hold, lgtm, ok-to-test | 2026-12-24 04:29 |
 | OCP 4.22 (`release-0.7`) | `v0.7.3` | [#242](https://github.com/medik8s/machine-deletion-remediation/pull/242) | 🟢 Merged | 3 | ✅ Approved | ✅ Passing | approved, lgtm | 2026-12-23 14:08 |
 
 ### NHC · Node Healthcheck Operator
