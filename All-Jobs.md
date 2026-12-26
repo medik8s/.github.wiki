@@ -831,19 +831,19 @@ Presubmits defined under each operator repository.
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
 | FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-main-5.0-e2e-system-tests-far-upstream-pr-upgrade` | periodic | `0 9 * * *` |  |  |
-| FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-medik8s-5.8-5.0-e2e-system-tests-far-weekly-aws` | periodic | `0 4 * * 1` |  |  |
+| FAR — Fence Agents Remediation | `periodic-ci-medik8s-fence-agents-remediation-medik8s-5.8-5.0-e2e-system-tests-far-daily-aws` | periodic | `0 4 * * *` |  |  |
 | MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-main-5.0-e2e-system-tests-mdr-upstream-pr-upgrade` | periodic | `0 10 * * *` |  |  |
-| MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-medik8s-5.8-5.0-e2e-system-tests-mdr-weekly-aws` | periodic | `0 4 * * 1` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-medik8s-machine-deletion-remediation-medik8s-5.8-5.0-e2e-system-tests-mdr-daily-aws` | periodic | `0 4 * * *` |  |  |
 | NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-main-5.0-e2e-system-tests-nhc-upstream-pr-upgrade` | periodic | `0 6 * * *` |  |  |
-| NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-medik8s-5.8-5.0-e2e-system-tests-nhc-weekly-aws` | periodic | `0 4 * * 1` |  |  |
+| NHC — Node Health Check | `periodic-ci-medik8s-node-healthcheck-operator-medik8s-5.8-5.0-e2e-system-tests-nhc-daily-aws` | periodic | `0 4 * * *` |  |  |
 | NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-main-5.0-e2e-system-tests-nmo-upstream-pr-upgrade` | periodic | `0 11 * * *` |  |  |
-| NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-medik8s-5.8-5.0-e2e-system-tests-nmo-weekly-aws` | periodic | `0 4 * * 1` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-medik8s-node-maintenance-operator-medik8s-5.8-5.0-e2e-system-tests-nmo-daily-aws` | periodic | `0 4 * * *` |  |  |
 | RHWA System Tests | `periodic-ci-openshift-rhwa-system-tests-main-5.0-tls-pqc-readiness-all` | periodic | `0 10 * * 3` |  |  |
 | RHWA System Tests | `periodic-ci-openshift-rhwa-system-tests-main-5.0-tls13-adherence-all` | periodic | `0 10 * * 1` |  |  |
 | SBR — Storage Based Remediation | `periodic-ci-medik8s-storage-based-remediation-main-5.0-e2e-system-tests-sbr-upstream-pr-upgrade` | periodic | `0 7 * * *` |  |  |
-| SBR — Storage Based Remediation | `periodic-ci-medik8s-storage-based-remediation-medik8s-5.8-5.0-e2e-system-tests-sbr-weekly-aws-odf` | periodic | `0 4 * * 1` |  |  |
+| SBR — Storage Based Remediation | `periodic-ci-medik8s-storage-based-remediation-medik8s-5.8-5.0-e2e-system-tests-sbr-daily-aws-odf` | periodic | `0 4 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-main-5.0-e2e-system-tests-snr-upstream-pr-upgrade` | periodic | `0 8 * * *` |  |  |
-| SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-medik8s-5.8-5.0-e2e-system-tests-snr-weekly-aws` | periodic | `0 4 * * 1` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-medik8s-self-node-remediation-medik8s-5.8-5.0-e2e-system-tests-snr-daily-aws` | periodic | `0 4 * * *` |  |  |
 
 ##### WAO
 
@@ -883,12 +883,18 @@ Presubmits defined under each operator repository.
 
 | Operator | Name | Type | Cron | Optional | Always run |
 | --- | --- | --- | --- | --- | --- |
+| FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-daily-aws` | periodic | `0 1 * * *` |  |  |
 | FAR — Fence Agents Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-far-weekly-aws` | periodic | `0 16 * * 2` |  |  |
+| MDR — Machine Deletion Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-mdr-daily-aws` | periodic | `0 1 * * *` |  |  |
 | MDR — Machine Deletion Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-mdr-weekly-aws` | periodic | `0 16 * * 4` |  |  |
+| NHC — Node Health Check | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-nhc-daily-aws` | periodic | `0 1 * * *` |  |  |
 | NHC — Node Health Check | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-nhc-weekly-aws` | periodic | `0 16 * * 5` |  |  |
+| NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-nmo-daily-aws` | periodic | `0 1 * * *` |  |  |
 | NMO — Node Maintenance Operator | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-nmo-weekly-aws` | periodic | `0 20 * * 4` |  |  |
 | SBR — Storage Based Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-sbr-weekly-aws-efs` | periodic | `0 20 * * 3` |  |  |
+| SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-sbr-daily-aws-odf` | periodic | `0 1 * * *` |  |  |
 | SBR — Storage Based Remediation + ODF | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-sbr-weekly-aws-odf` | periodic | `0 20 * * 2` |  |  |
+| SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-snr-daily-aws` | periodic | `0 1 * * *` |  |  |
 | SNR — Self Node Remediation | `periodic-ci-openshift-rhwa-system-tests-main-5.0-konflux-e2e-snr-weekly-aws` | periodic | `0 16 * * 3` |  |  |
 
 ##### Interop
